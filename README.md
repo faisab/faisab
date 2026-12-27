@@ -1,7 +1,11 @@
-<div align="center">
+<img src="faisal.png" align="left" width="190" hspace="24" alt="Faisal smiling in a red cap in front of Yosemite Valley">
 
-<img src="faisal.png" width="220" alt="Faisal Baig">
+<br>
 
-# Hello, I'm Faisal
+### Hello, I'm Faisal 👋
 
-</div>
+That's me in Yosemite, smiling directly into the sun.
+
+The gorilla is also me.
+
+<br clear="left">
