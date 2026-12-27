@@ -1,4 +1,4 @@
-<img src="faisal.png" align="left" width="190" hspace="24" alt="Faisal smiling in a red cap in front of Yosemite Valley">
+<img src="faisal.png" align="left" width="150" hspace="12" alt="Faisal smiling in a red cap in front of Yosemite Valley">
 
 <br>
 
