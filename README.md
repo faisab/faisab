@@ -4,7 +4,7 @@
 
 ### Hello, I'm Faisal 👋
 
-That's me in Yosemite, smiling directly into the sun.
+That's me in Yosemite.
 
 The gorilla is also me.
 
