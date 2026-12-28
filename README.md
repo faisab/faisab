@@ -6,6 +6,4 @@
 
 That's me in Yosemite.
 
-The gorilla is also me.
-
 <br clear="left">
